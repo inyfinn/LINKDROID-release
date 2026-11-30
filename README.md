@@ -36,8 +36,9 @@ Po instalacji komputer pokazuje kod QR, telefon go skanuje i gotowe. Obie aplika
 - **Wiadomości SMS:** czytanie i pisanie z klawiatury komputera.
 - **Powiadomienia z telefonu:** w Windows, z przyciskiem „Kopiuj kod” przy kodach SMS i wyciszaniem wybranych aplikacji.
 - **Połączenia:** wybieranie numeru z komputera i historia połączeń.
-- **Zdjęcia i filmy:** przeglądanie, pobieranie, przeciąganie prosto do folderu, Photoshopa czy innego programu. Przeciągasz od razu, bez czekania: nazwa i rozmiar pojawiają się natychmiast, a zawartość przychodzi z telefonu dopiero w chwili puszczenia. Na ekranie Start kafelek Zdjęcia ma podgląd po kliknięciu, zaznaczanie jak w Eksploratorze (Ctrl, Shift), przeciąganie prosto z kafelka i menu prawego przycisku. Zdjęcie na telefonie usuniesz, przeniesiesz do innego albumu albo zmienisz mu nazwę (F2) prosto z komputera. Usuwanie działa od razu, bez pytania, z przyciskiem Cofnij.
+- **Zdjęcia i filmy:** przeglądanie, pobieranie, przeciąganie prosto do folderu, Photoshopa czy innego programu. Przeciągasz od razu, bez czekania: nazwa i rozmiar pojawiają się natychmiast, a zawartość przychodzi z telefonu dopiero wtedy, gdy program docelowy jej potrzebuje. Okno LinkDroid nie zamarza w trakcie kopiowania, a po anulowaniu nic nie pobiera się dalej. Na ekranie Start kafelek Zdjęcia ma podgląd po kliknięciu, zaznaczanie jak w Eksploratorze (Ctrl, Shift), przeciąganie prosto z kafelka i menu prawego przycisku. Zdjęcie na telefonie usuniesz, przeniesiesz do innego albumu albo zmienisz mu nazwę (F2) prosto z komputera. Usuwanie działa od razu, bez pytania, z przyciskiem Cofnij.
 - **Wiadomości z dużym „Kopiuj kod”:** kod jednorazowy wykrywany zawsze (także w czatach RCS), dowolny fragment wiadomości zaznaczasz i kopiujesz jak zwykły tekst, na komputerze i w telefonie.
+- **Pliki telefonu:** foldery telefonu w oknie LinkDroid, lista albo siatka, sortowanie, zaznaczanie myszą, pobieranie prawym przyciskiem lub przeciąganiem. Widok „Ostatnie” pokazuje najnowsze pliki z całego telefonu, z folderem, w którym leżą.
 - **Telefon jako dysk w Eksploratorze Windows:** własna litera dysku, miniatury, pojemność telefonu.
 - **Ekran telefonu na komputerze ze sterowaniem myszą i klawiaturą,** także w pływającym oknie z ramką telefonu, które przesuwasz po pulpicie.
 - **Zrzut ekranu z telefonu** od razu na komputerze: otwórz, zapisz, kopiuj, edytuj.
@@ -65,7 +66,7 @@ Po instalacji komputer pokazuje kod QR, telefon go skanuje i gotowe. Obie aplika
 - Mały program LinkDroid na stale włączonym urządzeniu w domu (np. Synology NAS w Dockerze) daje stały punkt połączenia i wybudza komputer, gdy jesteś poza domem. Paruje się przez komputer, bez skanowania kodów.
 
 **Wygląd po Twojemu**
-- **Czysty, spójny wygląd na komputerze i telefonie:** ekran Start z kartą telefonu i kafelkami „Nowe z telefonu”, pasek boczny z ikonami o równej wielkości, motyw jasny i ciemny, cztery schematy kolorów.
+- **Czysty, spójny wygląd na komputerze i telefonie:** ekran Start z kartą telefonu i kafelkami „Nowe z telefonu”, pasek boczny z ikonami o równej wielkości, motyw jasny i ciemny, cztery schematy kolorów. Schemat zmienia cały ekran naraz: zaokrąglenia, zaznaczanie i okna dialogowe wyglądają tak samo wszędzie.
 - **Ustawienia jak na telefonie:** lista kategorii (Telefon i połączenie, Funkcje i dane, Aplikacja), każda z krótkim opisem. Wchodzisz w jedną i wracasz strzałką, bez przewijania długiej listy.
 - Na telefonie: motyw jasny lub ciemny jednym dotknięciem na górze ekranu Start, powiadomienia aktywne i historia przesuwane palcem.
 - Tryb „Dostosuj”: sam wybierasz kafelki (SMS, powiadomienia jednej aplikacji, zdjęcia, filmy, pliki, połączenia, schowek). Ekran wypełnia się treścią na każdym monitorze, od laptopa po 4K.
